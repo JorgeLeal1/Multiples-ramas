@@ -1,6 +1,10 @@
  
-// Validar version de rut sin guion
-function ValidarRut( rut ) {
+// Funciones combinadas
+function ValidarSinRut( rut ) {
+return 'rut';
+}
+
+function ValidarConRut ( rut ) {
 return 'rut';
 }
 
